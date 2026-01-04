@@ -1,0 +1,125 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    @* <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />*@
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="~/global.css" />
+    <link rel="stylesheet" href="~/css/site.css">
+    <link rel="stylesheet" href="~/css/firstpage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+
+    * {
+        direction: rtl;
+        padding: 0%;
+        margin: 0%;
+        font-weight: 200;
+        
+    }
+ a{
+     text-decoration:none;
+        font-size: 15px;
+ }
+</style>
+<body>
+    <div class="section1">
+        <div class="section1dakhdli pt-4">
+            <h1 class="mb-3">فروشگاه Sport</h1>
+            <p class="mb-xl-5  mt-5">در فروشگاه ما بهترین محصولات با کیفیت و قیمت مناسب عرضه می شود.</p>
+            <a class="mt-5" style="background-color: #DC143C;" asp-area="" asp-controller="Home" asp-action="viewProduct">مشاهده محصولات</a>
+        </div>
+    </div>
+    <!--section2-->
+    <div class="text-center  mt-5 mb-4">
+        <h3>مشاهده محصولات فروشگاه</h3>
+    </div>
+    <div>
+        <h4 class="mb-3 me-3 text-danger">جدیدترین محصولات</h4>
+        <section class="d-flex" style="background-color: #eee;">
+            <div class="container py-5 ">
+                <div class="row d-flex" id="123">
+                    <div class="col-12">
+                    </div>
+
+                </div>
+        </section>
+
+    </div>
+    <div>
+        <h4 class="mb-3 me-3 mt-3 text-danger">برترین محصولات</h4>
+        <section class="d-flex" style="background-color: #eee;">
+            <div class="container py-5 ">
+                <div class="row d-flex" id="slider2">
+                    <div class="col-12">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="hero">
+        <div class="video-wrap">
+            <video class="bg-video"
+                   autoplay
+                   muted
+                   loop
+                   playsinline
+                   preload="metadata"
+                   poster="poster.jpg">
+                <source src="/axstore/e92eae09-d5f7-43ac-be36-d703bba8bd4d.mp4" type="video/mp4" />
+                مرورگر شما از ویدئو پشتیبانی نمی‌کند.
+            </video>
+
+        </div>
+    </section>
+    <!--section3-->
+    <div class="bakhsh1">
+        <div class="avali"><h1 class="n"></div>
+        <div class="dovomi">
+            <div class="x"><h1 class="n"></div>
+            <div class="z"><h1 class="n"></div>
+        </div>
+    </div>
+
+    <!--section4-->
+    <div class="text-center pt-5 ticket" style="background-color:#D9E9CF;">
+        <h3 class="text-black ">ارسال تیکت به ما</h3>
+        <div class="d-flex mt-5" style="width: 100%;justify-content: center;">
+            <div style="width: 50%;"><img class="" src="/img/stylish-youngster-sitting-stairs-near-water-listening-music-lonely-african-american-man-black-sleeveless-with-green-fitness-tracker-enjoying-music-texting-device.jpg" style="width: 55%;height: 45vh;border-radius: 10px;"></div>
+            <div style="width: 50%;text-align: right;" class="pt-2">
+                <p class="mt-2 mb-3" style="font-size:20px;">کاربران گرامی، رضایت خود را درباره سایت و محصولات  برای ما تیکت نمایید.</p>
+                <label>ایمیل</label>
+                <input class="pe-2" id="emailticket" type="text" placeholder="ایمیل خود را وارد نمایید." style="width: 50%">
+                <br>
+                <input class="mt-4 mb-4" type="radio" id="razi" name="fav_language" value="1">
+                <label for="html">از خدمات سایت راضی هستم</label><br>
+                <input class="mt-2 mb-lg-5 " type="radio" id="notrazi" name="fav_language" value="2">
+                <label for="css">از خدمات سایت راضی نیستم</label>
+                <br>
+                <a onclick="addTicket()" class="submittiket">ثبت تیکت</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js" integrity="sha512-Ysw1DcK1P+uYLqprEAzNQJP+J4hTx4t/3X2nbVwszao8wD+9afLjBQYjz7Uk4ADP+Er++mJoScI42ueGtQOzEA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    @*  <script src="/wwwroot/js/helpers/swiper-bundle.min.js"></script>*@
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="~/js/helpers/ajax.js"></script>
+    <script src="~/js/firstpageslider.js"></script>
+
+
+ 
+
+</body>
+</html>

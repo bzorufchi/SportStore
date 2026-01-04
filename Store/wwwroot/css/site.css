@@ -1,0 +1,11 @@
+
+@font-face {
+    font-family: 'IranSans' ;
+    font-weight: normal;
+    font-style: normal;
+    src: url('/fonts/woff/IRANSansWeb_Medium.woff');
+}
+
+body {
+    font-family: 'IranSans' ;
+}

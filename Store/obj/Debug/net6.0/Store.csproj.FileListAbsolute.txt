@@ -1,0 +1,265 @@
+D:\store p\Store\Store\bin\Debug\net6.0\appsettings.Development.json
+D:\store p\Store\Store\bin\Debug\net6.0\appsettings.json
+D:\store p\Store\Store\bin\Debug\net6.0\Store.staticwebassets.runtime.json
+D:\store p\Store\Store\bin\Debug\net6.0\Store.exe
+D:\store p\Store\Store\bin\Debug\net6.0\Store.deps.json
+D:\store p\Store\Store\bin\Debug\net6.0\Store.runtimeconfig.json
+D:\store p\Store\Store\bin\Debug\net6.0\Store.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Store.pdb
+D:\store p\Store\Store\bin\Debug\net6.0\Azure.Core.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Azure.Identity.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Humanizer.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.SqlServer.Server.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Mono.TextTemplating.dll
+D:\store p\Store\Store\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.CodeDom.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.Memory.Data.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.Runtime.Caching.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.Text.Json.dll
+D:\store p\Store\Store\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+D:\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\store p\Store\Store\obj\Debug\net6.0\Store.csproj.AssemblyReference.cache
+D:\store p\Store\Store\obj\Debug\net6.0\Store.GeneratedMSBuildEditorConfig.editorconfig
+D:\store p\Store\Store\obj\Debug\net6.0\Store.AssemblyInfoInputs.cache
+D:\store p\Store\Store\obj\Debug\net6.0\Store.AssemblyInfo.cs
+D:\store p\Store\Store\obj\Debug\net6.0\Store.csproj.CoreCompileInputs.cache
+D:\store p\Store\Store\obj\Debug\net6.0\Store.MvcApplicationPartsAssemblyInfo.cache
+D:\store p\Store\Store\obj\Debug\net6.0\Store.RazorAssemblyInfo.cache
+D:\store p\Store\Store\obj\Debug\net6.0\Store.RazorAssemblyInfo.cs
+D:\store p\Store\Store\obj\Debug\net6.0\staticwebassets\msbuild.Store.Microsoft.AspNetCore.StaticWebAssets.props
+D:\store p\Store\Store\obj\Debug\net6.0\staticwebassets\msbuild.build.Store.props
+D:\store p\Store\Store\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Store.props
+D:\store p\Store\Store\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Store.props
+D:\store p\Store\Store\obj\Debug\net6.0\staticwebassets.pack.json
+D:\store p\Store\Store\obj\Debug\net6.0\staticwebassets.build.json
+D:\store p\Store\Store\obj\Debug\net6.0\staticwebassets.development.json
+D:\store p\Store\Store\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\store p\Store\Store\obj\Debug\net6.0\scopedcss\bundle\Store.styles.css
+D:\store p\Store\Store\obj\Debug\net6.0\scopedcss\projectbundle\Store.bundle.scp.css
+D:\store p\Store\Store\obj\Debug\net6.0\Store.csproj.CopyComplete
+D:\store p\Store\Store\obj\Debug\net6.0\Store.dll
+D:\store p\Store\Store\obj\Debug\net6.0\refint\Store.dll
+D:\store p\Store\Store\obj\Debug\net6.0\Store.pdb
+D:\store p\Store\Store\obj\Debug\net6.0\Store.genruntimeconfig.cache
+D:\store p\Store\Store\obj\Debug\net6.0\ref\Store.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\appsettings.Development.json
+E:\store p\store p\Store\Store\bin\Debug\net6.0\appsettings.json
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Store.staticwebassets.runtime.json
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Store.exe
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Store.deps.json
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Store.runtimeconfig.json
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Store.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Store.pdb
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Azure.Core.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Azure.Identity.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Humanizer.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.SqlServer.Server.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Mono.TextTemplating.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\Newtonsoft.Json.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.CodeDom.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.Drawing.Common.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.Memory.Data.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.Runtime.Caching.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.Security.Permissions.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.Text.Json.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\System.Windows.Extensions.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+E:\store p\store p\Store\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.csproj.AssemblyReference.cache
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.GeneratedMSBuildEditorConfig.editorconfig
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.AssemblyInfoInputs.cache
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.AssemblyInfo.cs
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.csproj.CoreCompileInputs.cache
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.MvcApplicationPartsAssemblyInfo.cache
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.RazorAssemblyInfo.cache
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.RazorAssemblyInfo.cs
+E:\store p\store p\Store\Store\obj\Debug\net6.0\staticwebassets\msbuild.Store.Microsoft.AspNetCore.StaticWebAssets.props
+E:\store p\store p\Store\Store\obj\Debug\net6.0\staticwebassets\msbuild.build.Store.props
+E:\store p\store p\Store\Store\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Store.props
+E:\store p\store p\Store\Store\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Store.props
+E:\store p\store p\Store\Store\obj\Debug\net6.0\staticwebassets.pack.json
+E:\store p\store p\Store\Store\obj\Debug\net6.0\staticwebassets.build.json
+E:\store p\store p\Store\Store\obj\Debug\net6.0\staticwebassets.development.json
+E:\store p\store p\Store\Store\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\store p\store p\Store\Store\obj\Debug\net6.0\scopedcss\bundle\Store.styles.css
+E:\store p\store p\Store\Store\obj\Debug\net6.0\scopedcss\projectbundle\Store.bundle.scp.css
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.dll
+E:\store p\store p\Store\Store\obj\Debug\net6.0\refint\Store.dll
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.pdb
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.genruntimeconfig.cache
+E:\store p\store p\Store\Store\obj\Debug\net6.0\ref\Store.dll
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.sourcelink.json
+E:\store p\store p\Store\Store\obj\Debug\net6.0\Store.csproj.Up2Date
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\appsettings.Development.json
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\appsettings.json
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Store.staticwebassets.runtime.json
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Store.exe
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Store.deps.json
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Store.runtimeconfig.json
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Store.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Store.pdb
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Azure.Core.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Azure.Identity.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Humanizer.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Abstractions.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.SqlServer.Server.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Mono.TextTemplating.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\Newtonsoft.Json.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.CodeDom.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.Drawing.Common.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.Memory.Data.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.Runtime.Caching.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.Security.Permissions.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.Text.Encodings.Web.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.Text.Json.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\System.Windows.Extensions.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\browser\lib\net6.0\System.Text.Encodings.Web.dll
+E:\store p\SportStore\SportStore\SportStore\Store\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.csproj.AssemblyReference.cache
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.GeneratedMSBuildEditorConfig.editorconfig
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.AssemblyInfoInputs.cache
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.AssemblyInfo.cs
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.csproj.CoreCompileInputs.cache
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.MvcApplicationPartsAssemblyInfo.cache
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.RazorAssemblyInfo.cache
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.RazorAssemblyInfo.cs
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\staticwebassets.build.json
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\staticwebassets.development.json
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\staticwebassets\msbuild.Store.Microsoft.AspNetCore.StaticWebAssets.props
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\staticwebassets\msbuild.build.Store.props
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.Store.props
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.Store.props
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\staticwebassets.pack.json
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\scopedcss\bundle\Store.styles.css
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\scopedcss\projectbundle\Store.bundle.scp.css
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.csproj.Up2Date
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.dll
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\refint\Store.dll
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.pdb
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\Store.genruntimeconfig.cache
+E:\store p\SportStore\SportStore\SportStore\Store\obj\Debug\net6.0\ref\Store.dll

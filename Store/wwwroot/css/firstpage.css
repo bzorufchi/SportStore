@@ -1,0 +1,264 @@
+﻿font-family: 'B Nazanin' !important;
+
+@media screen and (min-width: 992px) {
+    .navbar {
+        padding: 0;
+    }
+
+        .navbar .navbar-nav .nav-link {
+            padding: 1em 0;
+        }
+
+        .navbar .navbar-nav .nav-item {
+            margin: 0 1em;
+        }
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 14px;
+    margin-right: 20px;
+    color: white;
+    
+}
+
+.navbar .navbar-nav .nav-item {
+    position: relative;
+}
+
+    .navbar .navbar-nav .nav-item::after {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        content: "";
+        background-color: black;
+        width: 0%;
+        height: 4px;
+        transition: all 0.5s;
+    }
+
+    .navbar .navbar-nav .nav-item:hover::after {
+        width: 100%;
+    }
+
+.section1 {
+    background: url(/img/sports-tools.jpg);
+    background-size: cover;
+    position: 100% 100%;
+    background-position: 50% 70%;
+    width: 100%;
+    height: 90vh;
+    text-align: center;
+    padding-top: 15%;
+}
+
+.section1dakhdli {
+    background-color: rgba(79, 79, 79, 0.632);
+    width: 50%;
+    height: 40vh;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+}
+
+    .section1dakhdli h1 {
+        font-size: 40px;
+        color: white;
+    }
+
+    .section1dakhdli p {
+        font-size: 20px;
+        color: white !important;
+    }
+
+    .section1dakhdli a {
+        background-color: #9800ff;
+        padding: 6px 25px;
+        border-radius: 3px;
+        margin-right: 40px;
+        font-size: 15px;
+        color: white;
+        text-decoration: none;
+    }
+
+.bakhsh1 {
+    display: flex;
+}
+
+.avali {
+    width: 65%;
+    background: url(/img/man-playing-football-beach.jpg);
+    background-position: 50% 50%;
+    background-size: 100% 100%;
+    height: 70vh;
+    border-style: solid;
+    border-color: white;
+    transition: 10.5s;
+}
+
+    .avali:hover {
+        background-size: 120% 120%;
+    }
+
+    .avali .n {
+        font-size: 18px;
+        color: white;
+        padding-top: 45%;
+        padding-left: 5%;
+    }
+
+    .avali .m {
+        font-size: 18px;
+        color: white;
+        padding-top: 15px;
+        padding-left: 5%;
+    }
+
+.dovomi {
+    width: 35%;
+    height: 70vh;
+}
+
+.x {
+    background: url(/img/indoor-shot-happy-mixed-race-female-male-ready-fitness-training-carry-rolled-up-mats-arms-have-glad-faces-enjoy-active-life-everyday-regular-workout-wear-casual-sport-clothes.jpg);
+    background-position: 50% 50%;
+    background-size: 100% 100%;
+    height: 35vh;
+    transition: 10.5s;
+    border-style: solid;
+    border-color: white;
+    border-bottom: none;
+    border-left: none;
+}
+
+    .x:hover {
+        background-size: 120% 120%;
+    }
+
+    .x .n {
+        font-size: 18px;
+        color: white;
+        padding-top: 35%;
+        padding-left: 5%;
+    }
+
+    .x .m {
+        font-size: 18px;
+        color: white;
+        padding-top: 15px;
+        padding-left: 5%;
+    }
+
+.z {
+    background: url(/img/flat-lay-frame-with-pink-items-yellow-background.jpg);
+    background-position: 50% 50%;
+    background-size: 100% 100%;
+    height: 35vh;
+    transition: 10.5s;
+    border-style: solid;
+    border-color: white;
+    border-left: none;
+}
+
+    .z:hover {
+        background-size: 120% 120%;
+    }
+
+    .z .n {
+        font-size: 18px;
+        color: white;
+        padding-top: 35%;
+        padding-left: 5%;
+    }
+
+    .z .m {
+        font-size: 18px;
+        color: white;
+        padding-top: 15px;
+        padding-left: 5%;
+    }
+
+.product {
+    background-color: white;
+    width: 80%;
+    height: 60vh;
+    margin-right: 20px;
+    margin-left: 20px;
+    border-radius: 5px;
+}
+
+.ticket {
+    width: 100%;
+    height: 70vh;
+}
+
+.product img {
+    border-radius: 5px;
+}
+
+.product p {
+    font-size: 15px;
+}
+
+.product a {
+    background-color: #4c956c;
+    color: white;
+    font-size: 12px;
+    padding: 10px 20px;
+    width:30px;
+    height:30%;
+    border-radius: 5px;
+}
+
+.submittiket {
+    background-color: #d80032;
+    text-decoration: none;
+    color: white !important;
+    font-size: 15px;
+    padding: 8px 22px;
+    border-radius: 5px;
+    width: 15%;
+    height: 12%;
+    display: block;
+}
+
+
+/* یک بخش تمام‌صفحه (می‌توانید ارتفاع را عوض کنید) */
+.hero {
+    height: 100vh; /* تمام ارتفاع صفحه */
+    width: 100%;
+}
+
+/* ظرف ویدئو */
+.video-wrap {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    overflow: hidden; /* اضافات کراپ شود */
+    background: #000;
+}
+
+/* ویدئو کل div را پر می‌کند */
+.bg-video {
+    position: absolute;
+    inset: 0; /* top/right/bottom/left: 0 */
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* پر کردن با کراپ (مثل background-size: cover) */
+    object-position: center;
+}
+
+
+/* محتوای روی ویدئو (اختیاری) */
+.content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    padding: 24px;
+    color: #fff;
+}

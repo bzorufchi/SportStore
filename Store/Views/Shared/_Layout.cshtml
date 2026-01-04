@@ -1,0 +1,197 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Store</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="/css/site.css" />
+    <link rel="stylesheet" href="~/css/global.css" />
+    <link rel="stylesheet" href="/css/firstpage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ 
+</head>
+<body >
+    <div class="d-flex pt-4" style="width:100%">
+        <p class="text-center mt-2 me-5" id="fullname" style="font-size25px;padding-left:3%"></p>
+        <a class="text-center" href=" #" id="login2" onclick="logout()" style="text-decoration: none;background-color:red;color:white;
+display: block;height:40px;width:70px;border-radius: 5px;font-size:12px;padding-top:10px;padding-bottom10px">خروچ</a>
+
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-light" style="height: 10vh;background-color:#222222">
+        <div class="container-fluid">
+            <img width="96" height="96" src="https://img.icons8.com/color/144/nike.png" alt="nike" />
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse menu" id="navbarSupportedContent">
+                <a id="adminpanel" asp-area="" asp-controller="Home" asp-action="ProductAdminPanel">مدیریت محصولات </a>
+                <a asp-area="" asp-controller="Home" asp-action="Index">صفحه اصلی</a>
+                <a asp-area="" asp-controller="Home" asp-action="GetShowProductLike">مشاهده محصولات برتر</a>
+                <a asp-area="" asp-controller="Home" asp-action="category"> دسته بندی محصولات</a>
+                <a asp-area="" asp-controller="Home" asp-action="ourservices">خدمات ما</a>
+                <a asp-area="" asp-controller="Home" asp-action="aboutus">درباره ما</a>
+                <a asp-area="" asp-controller="Home" asp-action="contactus">تماس با ما</a>
+                <form class="d-flex me-lg-5" style="width: 30%;">
+                    <input class="me-2 " id="textsearch" type="search" placeholder="جستجو کنید..."
+                           aria-label="Search" style="width:130%;height: 5vh;background-color:white;padding: 5px;border-radius: 5px;border-style: none;">
+                    <a  onclick="Searchproducte()"  class="" style="text-decoration: none;
+          background-color:#ef233c;color: white;
+          display: block;padding-right: 20px;padding-left: 20px;padding-top: 8px !important;border-radius: 5px;font-size:13px;">جستجو</a>
+                </form>
+                <div 
+                    id="logout" class="me-3">
+                    <a asp-area="" asp-controller="Home" asp-action="SignUp" class="text-center" style="text-decoration: none;
+          background-color:#59AC77;color:white;
+          display: block;padding-right: 15px;padding-left: 15px;width:110px;height:35px;padding-top:10px;padding-bottom:10px;border-radius: 5px;font-size:12px;">ورود / ثبت نام</a>
+
+                
+                </div>
+                <div id="login">
+                    <a asp-area="" asp-controller="Home" asp-action="Cart" class="" style="text-decoration: none;
+background-color: rgb(255, 255, 255);color: rgb(0, 0, 0);
+display: block;padding-right: 15px;padding-left: 15px;padding-top: 4px;border-radius: 5px;font-size:12px;border-style: solid ;border-width: 2px;border-color: blue;">سبد خرید<img class="me-1 mb-1" width="25" height="25" src="https://img.icons8.com/ios/50/7950F2/shopify.png" alt="shopify" /></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- /*header*/ -->
+    <div class="">
+        <main >
+            @RenderBody()
+        </main>
+    </div>
+
+
+
+    <!--footer-->
+    <div class="">
+        <!-- Footer -->
+        <footer class="text-center text-lg-start text-white"
+                style="background-color:#222222">
+            <!-- Grid container -->
+            <div class="container p-4 pb-0">
+                <!-- Section: Links -->
+                <section class="">
+                    <!--Grid row-->
+                    <div class="row">
+                        <!-- Grid column -->
+                        <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3" style="text-align: right;text-align: justify;line-height: 30px;">
+                            <h6 class="text-uppercase mb-4 font-weight-bold">
+                                فروشگاه Sport
+                            </h6>
+                            <p>
+                                فروشگاه Sport بهترین محصولات ورزشی، محصولات باشگاهی را عرضه می نماید. ما در تلاشیم محصولات را با قیمتی مناسب و در کمترین زمان به مشتریان گرامی برسانیم .
+                            </p>
+                        </div>
+                        <!-- Grid column -->
+
+                        <hr class="w-100 clearfix d-md-none" />
+
+                        <!-- Grid column -->
+                        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3" style="text-align: right;">
+                            <h6 class="text-uppercase mb-4 font-weight-bold">دسترسی سریع</h6>
+                            <p>
+                                <a href="#" class="text-white">صفحه اصلی</a>
+                            </p>
+                            <p>
+                                <a href="#" class="text-white">مشاهده محصولات</a>
+                            </p>
+                            <p>
+                                <a href="#" class="text-white">دسته بندی ها</a>
+                            </p>
+                            <p>
+                                <a href="#" class="text-white">درباره ما</a>
+                            </p>
+                        </div>
+                        <!-- Grid column -->
+
+                        <hr class="w-100 clearfix d-md-none" />
+
+                        <!-- Grid column -->
+                        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3" style="text-align: right;">
+                            <img src="/img/ENAMADpng.parspng.com_.png" style="background-color: white;border-radius: 5px;">
+                        </div>
+
+                        <!-- Grid column -->
+                        <hr class="w-100 clearfix d-md-none" />
+
+                        <!-- Grid column -->
+                        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3" style="text-align: right;">
+                            <h6 class=" mb-4 font-weight-bold">ارتباط با ما</h6>
+                            <p><i class="fas fa-home ms-2"></i>تهران</p>
+                            <p><i class="fas fa-envelope ms-2"></i>b.zorufchi@gmail.com</p>
+                            <p><i class="fas fa-phone ms-2 "></i>09102224296</p>
+
+                        </div>
+                        <!-- Grid column -->
+                    </div>
+                    <!--Grid row-->
+                </section>
+                <!-- Section: Links -->
+                <hr class="my-3">
+                <!-- Section: Copyright -->
+                <section class="p-3 pt-0">
+                    <div class="row d-flex align-items-center" style="text-align: right;">
+                        <!-- Grid column -->
+                        <!-- Grid column -->
+                        <!-- Grid column -->
+                        <div class="col-md-5 col-lg-4 ml-lg-0 text-center text-md-end" style="text-align: right;">
+                            <!-- Facebook -->
+                            <a class="btn m-1"
+                               class=""
+                               role="button">
+                                <img width="32" height="32" src="https://img.icons8.com/glyph-neue/64/FFFFFF/instagram-new--v1.png" alt="instagram-new--v1" />
+                            </a>
+
+                            <!-- Twitter -->
+                            <a class="btn m-1"
+                               class=""
+                               role="button">
+                                <img width="32" height="32" src="https://img.icons8.com/external-yogi-aprelliyanto-glyph-yogi-aprelliyanto/32/FFFFFF/external-paper-plane-design-thinking-yogi-aprelliyanto-glyph-yogi-aprelliyanto.png" alt="external-paper-plane-design-thinking-yogi-aprelliyanto-glyph-yogi-aprelliyanto" />
+                            </a>
+
+                            <!-- Google -->
+                            <a class="btn  m-1"
+                               class=""
+                               role="button">
+                                <img width="32" height="32" src="https://img.icons8.com/glyph-neue/64/FFFFFF/twitter.png" alt="twitter" />
+                            </a>
+
+                            <!-- Instagram -->
+                            <a class="btn  m-1"
+                               class=""
+                               role="button" >
+                                <img width="32" height="32" src="https://img.icons8.com/ios-filled/50/FFFFFF/google-logo.png"  alt="google-logo" />
+                            </a>
+                        </div>
+
+                    </div>
+                </section>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js" integrity="sha512-Ysw1DcK1P+uYLqprEAzNQJP+J4hTx4t/3X2nbVwszao8wD+9afLjBQYjz7Uk4ADP+Er++mJoScI42ueGtQOzEA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="~/js/helpers/ajax.js"></script>
+    <script src="~/js/helpers/Layout.js"></script>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
